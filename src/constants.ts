@@ -311,7 +311,7 @@ export const GAMES: Game[] = [
 
 export const CATEGORIES_CONFIG = [
   { id: Category.PUZZLES, name: 'ألغاز وذكاء', icon: '🧠', color: 'bg-fun-purple' },
-  { id: Category.MATH, name: 'مغامرات الحساب', icon: '🔢', color: 'bg-fun-orange' },
+  // { id: Category.MATH, name: 'مغامرات الحساب', icon: '🔢', color: 'bg-fun-orange' },
   { id: Category.STORIES, name: 'قصص وحكايات', icon: '📖', color: 'bg-primary' },
   { id: Category.SCIENCE, name: 'علوم بسيطة', icon: '🔬', color: 'bg-secondary' },
   { id: Category.CREATIVE, name: 'أنشطة إبداعية', icon: '🎨', color: 'bg-fun-green' },
