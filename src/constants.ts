@@ -33,13 +33,46 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     id: '4',
-    title: 'رحلة إلى أعماق المحيط',
+    title: 'رحلة إلى أعماق البحار',
     excerpt: 'شاهد فيديو مذهل عن الكائنات البحرية العجيبة.',
-    content: 'المحيط مليء بالأسرار والكائنات الملونة. من الحيتان الضخمة إلى الشعاب المرجانية الصغيرة، كل شيء هناك يسبح في تناغم مذهل.',
+    content: 'المحيط مليء بالأسرار والكائنات الملونة. من الحيتان الضخمة إلى الشعاب المرجانية الصغيرة، كل شيء هناك يسبح في تناغم مذهل. هل تعلم أن الحوت الأزرق هو أكبر كائن على وجه الأرض؟ يمكنه أن ينمو ليصل طوله إلى 30 متراً!',
     category: Category.SCIENCE,
-    image: 'https://picsum.photos/seed/ocean/800/600',
-    videoUrl: 'https://www.youtube.com/embed/v64KOxKVzvo',
+    image: 'https://images.unsplash.com/photo-1582967788606-a171c1080cb0?w=800&q=80',
+    videoUrl: 'https://www.youtube.com/embed/VJgJco9hex4?si=l0nNoUyUv2AQTPvI',
     date: '2024-03-21',
+    readTime: 'فيديو'
+  },
+  {
+    id: '6',
+    title: 'تعلم الحروف العربية مع الحركات',
+    excerpt: 'فيديو ممتع لتعليم الأطفال الحروف العربية بطريقة سهلة.',
+    content: 'هيا نتعلم الحروف العربية الجميلة! في هذا الفيديو، سنتعرف على طريقة نطق الحروف مع الفتحة والضمة والكسرة. تذكر أن تكرر خلف المعلم لتتعلم بسرعة.',
+    category: Category.STORIES,
+    image: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80',
+    videoUrl: 'https://www.youtube.com/embed/XAhAFnlonQU?si=xvJyrH0K61ECO3v0',
+    date: '2024-03-23',
+    readTime: 'فيديو'
+  },
+  {
+    id: '7',
+    title: 'مغامرة الأرقام من 1 إلى 10',
+    excerpt: 'تعلم العد باللغة العربية مع الأناشيد الممتعة.',
+    content: 'الأرقام هي أصدقاؤنا! سنتعلم اليوم كيف نعد من واحد إلى عشرة. كم تفاحة ترى في الشجرة؟ هيا نعدها معاً: واحد، اثنان، ثلاثة...',
+    category: Category.MATH,
+    image: 'https://images.unsplash.com/photo-1594608661623-aa0bd3a67d28?w=800&q=80',
+    videoUrl: 'https://www.youtube.com/embed/eZmQ-SnSD8Y?si=EY0IekNfNKDf4wjz',
+    date: '2024-03-24',
+    readTime: 'فيديو'
+  },
+  {
+    id: '8',
+    title: 'أصوات الحيوانات للأطفال',
+    excerpt: 'هل تعرف كيف يصدر الأسد صوته؟ اكتشف أصوات الحيوانات في هذا الفيديو.',
+    content: 'المزرعة مليئة بالأصوات! البقرة تقول مووو، والخروف يقول مااا. هيا نتعرف على أصوات حيوانات الغابة والمزرعة في هذا الفيديو التفاعلي.',
+    category: Category.SCIENCE,
+    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80',
+    videoUrl: 'https://www.youtube.com/embed/3szXczJkM5g?si=BhbfHdjiKAwImqZP',
+    date: '2024-03-25',
     readTime: 'فيديو'
   },
   {
@@ -48,7 +81,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt: 'القصة الكلاسيكية الشهيرة عن الصبر والمثابرة.',
     content: 'تحدى الأرنب السريع السلحفاة البطيئة في سباق. نام الأرنب في منتصف الطريق ظناً منه أنه سيفوز بسهولة، لكن السلحفاة استمرت في المشي حتى وصلت للنهاية.',
     category: Category.STORIES,
-    image: 'https://picsum.photos/seed/rabbit/800/600',
+    image: 'https://images.unsplash.com/photo-1534351590666-13e3e96b5017?w=800&q=80',
     date: '2024-03-22',
     readTime: '6 دقائق'
   }
@@ -92,17 +125,45 @@ export const PUZZLES: Puzzle[] = [
 export const GAMES: Game[] = [
   {
     id: 'g1',
-    title: 'متاهة الحروف',
-    description: 'ساعد الحرف "أ" في الوصول إلى التفاحة!',
-    thumbnail: 'https://picsum.photos/seed/maze/400/300',
-    url: '#'
+    title: 'مطابقة الحروف العربية',
+    description: 'لعبة ممتعة لمطابقة الحروف العربية مع الكلمات والصور المناسبة.',
+    thumbnail: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=400&q=80',
+    url: 'https://wordwall.net/embed/0bdc8c04372541c1888f57965adfcc8a'
   },
   {
     id: 'g2',
-    title: 'تلوين الأشكال',
-    description: 'لون المربع باللون الأحمر والدائرة بالأزرق.',
-    thumbnail: 'https://picsum.photos/seed/color/400/300',
-    url: '#'
+    title: 'تحدي الأرقام العربية',
+    description: 'تعلم الأرقام العربية من 0 إلى 10 من خلال لعبة المطابقة التفاعلية.',
+    thumbnail: 'https://images.unsplash.com/photo-1509228468518-180dd4864904?w=400&q=80',
+    url: 'https://wordwall.net/embed/resource/80112048'
+  },
+  {
+    id: 'g3',
+    title: 'عالم الأشكال الهندسية',
+    description: 'اكتشف الأشكال الهندسية المختلفة وميز بينها في هذه اللعبة التعليمية.',
+    thumbnail: 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400&q=80',
+    url: 'https://wordwall.net/embed/resource/1d0228ffd6754c9abaf97419f3cd5a2d'
+  },
+  {
+    id: 'g4',
+    title: 'حيوانات الغابة العربية',
+    description: 'تعرف على أسماء حيوانات الغابة باللغة العربية في جو من المرح.',
+    thumbnail: 'https://images.unsplash.com/photo-1534351590666-13e3e96b5017?w=400&q=80',
+    url: 'https://wordwall.net/embed/resource/329943705ce447f5bffcb2a20839afec'
+  },
+  {
+    id: 'g5',
+    title: 'مسابقة الألوان الممتعة',
+    description: 'اختبر معرفتك بالألوان من خلال مسابقة تفاعلية سريعة ومشوقة.',
+    thumbnail: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=400&q=80',
+    url: 'https://wordwall.net/embed/resource/8f5a8bc50f5d483d9e5fbfd39fc088a0'
+  },
+  {
+    id: 'g6',
+    title: 'رحلة الطعام الصحي',
+    description: 'تعلم التمييز بين الطعام الصحي وغير الصحي في هذه اللعبة المفيدة.',
+    thumbnail: 'https://images.unsplash.com/photo-1485546246426-74dc88dec4d9?w=400&q=80',
+    url: 'https://wordwall.net/embed/resource/0abad26b8c7247088b967831f4348ee0'
   }
 ];
 

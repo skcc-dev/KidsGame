@@ -1,16 +1,16 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { 
-  Home, 
-  BookOpen, 
-  Brain, 
-  Calculator, 
-  FlaskConical, 
-  Palette, 
-  Star, 
-  Trophy, 
-  Settings, 
-  Volume2, 
+import {
+  Home,
+  BookOpen,
+  Brain,
+  Calculator,
+  FlaskConical,
+  Palette,
+  Star,
+  Trophy,
+  Settings,
+  Volume2,
   ArrowRight,
   ChevronLeft,
   CheckCircle2,
@@ -26,18 +26,18 @@ import { BLOG_POSTS, PUZZLES, CATEGORIES_CONFIG, GAMES } from './constants';
 
 // --- Components ---
 
-const Navbar = ({ userState, onNavigate, activeTab }: { 
-  userState: UserState, 
+const Navbar = ({ userState, onNavigate, activeTab }: {
+  userState: UserState,
   onNavigate: (tab: string) => void,
-  activeTab: string 
+  activeTab: string
 }) => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
     <nav className="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b-4 border-black/5 px-4 py-3">
       <div className="max-w-7xl mx-auto flex justify-between items-center">
-        <div 
-          className="flex items-center gap-2 cursor-pointer" 
+        <div
+          className="flex items-center gap-2 cursor-pointer"
           onClick={() => onNavigate('home')}
         >
           <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white shadow-lg">
@@ -47,31 +47,31 @@ const Navbar = ({ userState, onNavigate, activeTab }: {
         </div>
 
         <div className="hidden md:flex items-center gap-6">
-          <button 
+          <button
             onClick={() => onNavigate('home')}
             className={`font-bold text-lg hover:text-primary transition-colors ${activeTab === 'home' ? 'text-primary underline underline-offset-8' : 'text-gray-600'}`}
           >
             الرئيسية
           </button>
-          <button 
+          <button
             onClick={() => onNavigate('categories')}
             className={`font-bold text-lg hover:text-primary transition-colors ${activeTab === 'categories' ? 'text-primary underline underline-offset-8' : 'text-gray-600'}`}
           >
             الأقسام
           </button>
-          <button 
+          <button
             onClick={() => onNavigate('puzzles')}
             className={`font-bold text-lg hover:text-primary transition-colors ${activeTab === 'puzzles' ? 'text-primary underline underline-offset-8' : 'text-gray-600'}`}
           >
             الألغاز
           </button>
-          <button 
+          <button
             onClick={() => onNavigate('games')}
             className={`font-bold text-lg hover:text-primary transition-colors ${activeTab === 'games' ? 'text-primary underline underline-offset-8' : 'text-gray-600'}`}
           >
             الألعاب
           </button>
-          <button 
+          <button
             onClick={() => onNavigate('parents')}
             className={`font-bold text-lg hover:text-primary transition-colors ${activeTab === 'parents' ? 'text-primary underline underline-offset-8' : 'text-gray-600'}`}
           >
@@ -93,7 +93,7 @@ const Navbar = ({ userState, onNavigate, activeTab }: {
       {/* Mobile Menu */}
       <AnimatePresence>
         {isOpen && (
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
@@ -113,10 +113,10 @@ const Navbar = ({ userState, onNavigate, activeTab }: {
   );
 };
 
-const Hero = ({ onStart }: { onStart: () => void }) => (
+const Hero = ({ onStart, onWatchVideo }: { onStart: () => void, onWatchVideo: () => void }) => (
   <section className="relative overflow-hidden py-12 md:py-24 px-4">
     <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-      <motion.div 
+      <motion.div
         initial={{ opacity: 0, x: 50 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{ duration: 0.6 }}
@@ -136,13 +136,13 @@ const Hero = ({ onStart }: { onStart: () => void }) => (
           <button onClick={onStart} className="btn-playful bg-primary text-white">
             ابدأ المغامرة الآن <Gamepad2 />
           </button>
-          <button className="btn-playful bg-white text-gray-700 border-2 border-gray-100">
+          <button onClick={onWatchVideo} className="btn-playful bg-white text-gray-700 border-2 border-gray-100">
             شاهد فيديو <Volume2 />
           </button>
         </div>
       </motion.div>
 
-      <motion.div 
+      <motion.div
         initial={{ opacity: 0, scale: 0.8 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.8 }}
@@ -150,9 +150,9 @@ const Hero = ({ onStart }: { onStart: () => void }) => (
       >
         <div className="absolute -top-10 -left-10 w-32 h-32 bg-secondary/20 rounded-full blur-3xl animate-pulse"></div>
         <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-primary/20 rounded-full blur-3xl animate-pulse"></div>
-        <img 
-          src="https://picsum.photos/seed/kids-learning/800/800" 
-          alt="Kids Learning" 
+        <img
+          src="https://images.unsplash.com/photo-1485546246426-74dc88dec4d9?w=800&q=80"
+          alt="Kids Learning"
           className="rounded-[3rem] shadow-2xl border-8 border-white relative z-10 animate-float"
           referrerPolicy="no-referrer"
         />
@@ -235,18 +235,17 @@ const PuzzleGame: React.FC<{ puzzle: Puzzle, onComplete: (success: boolean) => v
           <button
             key={option}
             onClick={() => setSelectedOption(option)}
-            className={`p-4 rounded-2xl font-bold text-lg border-4 transition-all ${
-              selectedOption === option 
-                ? 'border-primary bg-primary/5 text-primary' 
-                : 'border-gray-100 hover:border-primary/30'
-            }`}
+            className={`p-4 rounded-2xl font-bold text-lg border-4 transition-all ${selectedOption === option
+              ? 'border-primary bg-primary/5 text-primary'
+              : 'border-gray-100 hover:border-primary/30'
+              }`}
           >
             {option}
           </button>
         ))}
       </div>
 
-      <button 
+      <button
         disabled={!selectedOption || showFeedback === 'success'}
         onClick={handleCheck}
         className={`w-full btn-playful ${selectedOption && showFeedback !== 'success' ? 'bg-primary text-white' : 'bg-gray-200 text-gray-400 cursor-not-allowed'}`}
@@ -256,14 +255,14 @@ const PuzzleGame: React.FC<{ puzzle: Puzzle, onComplete: (success: boolean) => v
 
       <AnimatePresence>
         {showFeedback === 'success' && (
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             className="mt-8 p-6 bg-fun-green/10 rounded-2xl border-2 border-fun-green text-center"
           >
             <CheckCircle2 size={48} className="text-fun-green mx-auto mb-4" />
             <h3 className="text-2xl font-black text-fun-green mb-4">أحسنت! الإجابة صحيحة</h3>
-            <button 
+            <button
               onClick={() => onComplete(true)}
               className="btn-playful bg-fun-green text-white mx-auto"
             >
@@ -275,7 +274,7 @@ const PuzzleGame: React.FC<{ puzzle: Puzzle, onComplete: (success: boolean) => v
 
       <AnimatePresence>
         {showFeedback === 'error' && (
-          <motion.div 
+          <motion.div
             initial={{ scale: 0.5, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0.5, opacity: 0 }}
@@ -308,15 +307,15 @@ const BlogSection = ({ posts, onReadMore }: { posts: BlogPost[], onReadMore: (p:
 
       <div className="grid md:grid-cols-3 gap-8">
         {posts.map((post) => (
-          <motion.div 
-            key={post.id} 
+          <motion.div
+            key={post.id}
             whileHover={{ y: -10 }}
             className="card-playful overflow-hidden group"
           >
             <div className="relative h-48 -mx-6 -mt-6 mb-6 overflow-hidden">
-              <img 
-                src={post.image} 
-                alt={post.title} 
+              <img
+                src={post.image}
+                alt={post.title}
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 referrerPolicy="no-referrer"
               />
@@ -331,7 +330,7 @@ const BlogSection = ({ posts, onReadMore }: { posts: BlogPost[], onReadMore: (p:
             </div>
             <h3 className="text-xl font-black mb-3">{post.title}</h3>
             <p className="text-gray-600 mb-6 line-clamp-2">{post.excerpt}</p>
-            <button 
+            <button
               onClick={() => onReadMore(post)}
               className="flex items-center gap-2 font-bold text-primary group-hover:gap-4 transition-all"
             >
@@ -380,7 +379,7 @@ const ParentsSection = () => (
   </section>
 );
 
-const GamesSection = ({ games }: { games: Game[] }) => (
+const GamesSection = ({ games, onPlay }: { games: Game[], onPlay: (game: Game) => void }) => (
   <section className="py-16 px-4">
     <div className="max-w-7xl mx-auto">
       <div className="text-center mb-12">
@@ -389,15 +388,16 @@ const GamesSection = ({ games }: { games: Game[] }) => (
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
         {games.map((game) => (
-          <motion.div 
-            key={game.id} 
+          <motion.div
+            key={game.id}
             whileHover={{ y: -10 }}
             className="card-playful group cursor-pointer"
+            onClick={() => onPlay(game)}
           >
             <div className="relative h-48 -mx-6 -mt-6 mb-6 overflow-hidden">
-              <img 
-                src={game.thumbnail} 
-                alt={game.title} 
+              <img
+                src={game.thumbnail}
+                alt={game.title}
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 referrerPolicy="no-referrer"
               />
@@ -422,6 +422,7 @@ const GamesSection = ({ games }: { games: Game[] }) => (
 export default function App() {
   const [activeTab, setActiveTab] = useState('home');
   const [selectedPost, setSelectedPost] = useState<BlogPost | null>(null);
+  const [selectedGame, setSelectedGame] = useState<Game | null>(null);
   const [userState, setUserState] = useState<UserState>({
     points: 120,
     badges: ['مستكشف مبتدئ'],
@@ -443,32 +444,32 @@ export default function App() {
   const renderContent = () => {
     if (selectedPost) {
       return (
-        <motion.article 
+        <motion.article
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           className="max-w-4xl mx-auto py-12 px-4"
         >
-          <button 
+          <button
             onClick={() => setSelectedPost(null)}
             className="flex items-center gap-2 text-primary font-bold mb-8 hover:gap-4 transition-all"
           >
             <ArrowRight /> العودة للمقالات
           </button>
-          <img 
-            src={selectedPost.image} 
-            alt={selectedPost.title} 
+          <img
+            src={selectedPost.image}
+            alt={selectedPost.title}
             className="w-full h-[400px] object-cover rounded-[3rem] mb-12 shadow-xl"
             referrerPolicy="no-referrer"
           />
           {selectedPost.videoUrl && (
             <div className="mb-12 rounded-[3rem] overflow-hidden shadow-2xl aspect-video bg-black">
-              <iframe 
-                width="100%" 
-                height="100%" 
-                src={selectedPost.videoUrl} 
-                title="YouTube video player" 
-                frameBorder="0" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+              <iframe
+                width="100%"
+                height="100%"
+                src={selectedPost.videoUrl}
+                title="YouTube video player"
+                frameBorder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowFullScreen
               ></iframe>
             </div>
@@ -476,7 +477,7 @@ export default function App() {
           <h1 className="text-5xl font-black mb-6 leading-tight">{selectedPost.title}</h1>
           <div className="flex items-center gap-6 mb-12 text-gray-500 font-bold">
             <span className="flex items-center gap-2"><BookOpen size={20} /> {selectedPost.category}</span>
-            <button 
+            <button
               onClick={() => {
                 const utterance = new SpeechSynthesisUtterance(selectedPost.content);
                 utterance.lang = 'ar-SA';
@@ -494,12 +495,59 @@ export default function App() {
       );
     }
 
+    if (selectedGame) {
+      return (
+        <motion.div
+          initial={{ opacity: 0, scale: 0.95 }}
+          animate={{ opacity: 1, scale: 1 }}
+          className="max-w-6xl mx-auto py-12 px-4"
+        >
+          <div className="flex justify-between items-center mb-8">
+            <h2 className="text-3xl font-black">{selectedGame.title}</h2>
+            <button
+              onClick={() => setSelectedGame(null)}
+              className="btn-playful bg-gray-100 text-gray-700 flex items-center gap-2"
+            >
+              <ArrowRight /> العودة للألعاب
+            </button>
+          </div>
+          <div className="bg-black rounded-[3rem] overflow-hidden shadow-2xl aspect-video relative">
+            <iframe
+              src={selectedGame.url}
+              className="w-full h-full border-0"
+              title={selectedGame.title}
+              allow="autoplay; fullscreen"
+              allowFullScreen
+            ></iframe>
+          </div>
+          <div className="mt-8 p-6 bg-white rounded-2xl shadow-sm border-2 border-gray-100">
+            <p className="text-xl text-gray-600 font-bold">{selectedGame.description}</p>
+          </div>
+        </motion.div>
+      );
+    }
+
     switch (activeTab) {
       case 'home':
         return (
           <>
-            <Hero onStart={() => setActiveTab('categories')} />
-            <CategoryGrid onSelectCategory={(c) => setActiveTab('categories')} />
+            <Hero
+              onStart={() => setActiveTab('categories')}
+              onWatchVideo={() => {
+                const videoPost = BLOG_POSTS.find(p => p.videoUrl);
+                if (videoPost) setSelectedPost(videoPost);
+              }}
+            />
+            <CategoryGrid onSelectCategory={(catId) => {
+              if (catId === Category.PUZZLES) setActiveTab('puzzles');
+              else if (catId === Category.MATH) setActiveTab('puzzles'); // Or a specific math section if added
+              else if (catId === Category.STORIES) {
+                // Scroll to blog section
+                const blogSection = document.getElementById('blog-section');
+                blogSection?.scrollIntoView({ behavior: 'smooth' });
+              }
+              else setActiveTab('categories');
+            }} />
             <div className="py-16 bg-accent/5">
               <div className="max-w-7xl mx-auto px-4">
                 <div className="text-center mb-12">
@@ -508,11 +556,22 @@ export default function App() {
                 <PuzzleGame puzzle={PUZZLES[0]} onComplete={handlePuzzleComplete} />
               </div>
             </div>
-            <BlogSection posts={BLOG_POSTS} onReadMore={(p) => setSelectedPost(p)} />
+            <div id="blog-section">
+              <BlogSection posts={BLOG_POSTS} onReadMore={(p) => setSelectedPost(p)} />
+            </div>
           </>
         );
       case 'categories':
-        return <CategoryGrid onSelectCategory={() => {}} />;
+        return <CategoryGrid onSelectCategory={(catId) => {
+          if (catId === Category.PUZZLES) setActiveTab('puzzles');
+          else if (catId === Category.STORIES) {
+            setActiveTab('home');
+            setTimeout(() => {
+              document.getElementById('blog-section')?.scrollIntoView({ behavior: 'smooth' });
+            }, 100);
+          }
+          // Handle other categories as needed
+        }} />;
       case 'puzzles':
         return (
           <div className="py-16 px-4">
@@ -529,20 +588,32 @@ export default function App() {
       case 'parents':
         return <ParentsSection />;
       case 'games':
-        return <GamesSection games={GAMES} />;
+        return <GamesSection games={GAMES} onPlay={(game) => setSelectedGame(game)} />;
       default:
-        return <Hero onStart={() => setActiveTab('categories')} />;
+        return (
+          <Hero
+            onStart={() => setActiveTab('categories')}
+            onWatchVideo={() => {
+              const videoPost = BLOG_POSTS.find(p => p.videoUrl);
+              if (videoPost) setSelectedPost(videoPost);
+            }}
+          />
+        );
     }
   };
 
   return (
     <div className="min-h-screen flex flex-col font-sans">
-      <Navbar 
-        userState={userState} 
-        onNavigate={(tab) => { setActiveTab(tab); setSelectedPost(null); }} 
+      <Navbar
+        userState={userState}
+        onNavigate={(tab) => {
+          setActiveTab(tab);
+          setSelectedPost(null);
+          setSelectedGame(null);
+        }}
         activeTab={activeTab}
       />
-      
+
       <main className="flex-grow">
         <AnimatePresence mode="wait">
           <motion.div
