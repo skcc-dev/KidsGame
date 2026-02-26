@@ -540,12 +540,17 @@ export default function App() {
             />
             <CategoryGrid onSelectCategory={(catId) => {
               if (catId === Category.PUZZLES) setActiveTab('puzzles');
-              else if (catId === Category.MATH) setActiveTab('puzzles'); // Or a specific math section if added
+              else if (catId === Category.MATH) setActiveTab('games');
               else if (catId === Category.STORIES) {
                 // Scroll to blog section
                 const blogSection = document.getElementById('blog-section');
                 blogSection?.scrollIntoView({ behavior: 'smooth' });
               }
+              else if (catId === Category.SCIENCE) {
+                const videoPost = BLOG_POSTS.find(p => p.videoUrl);
+                if (videoPost) setSelectedPost(videoPost);
+              }
+              else if (catId === Category.CREATIVE) setActiveTab('games');
               else setActiveTab('categories');
             }} />
             <div className="py-16 bg-accent/5">
@@ -564,13 +569,18 @@ export default function App() {
       case 'categories':
         return <CategoryGrid onSelectCategory={(catId) => {
           if (catId === Category.PUZZLES) setActiveTab('puzzles');
+          else if (catId === Category.MATH) setActiveTab('games');
           else if (catId === Category.STORIES) {
             setActiveTab('home');
             setTimeout(() => {
               document.getElementById('blog-section')?.scrollIntoView({ behavior: 'smooth' });
             }, 100);
           }
-          // Handle other categories as needed
+          else if (catId === Category.SCIENCE) {
+            const videoPost = BLOG_POSTS.find(p => p.videoUrl);
+            if (videoPost) setSelectedPost(videoPost);
+          }
+          else if (catId === Category.CREATIVE) setActiveTab('games');
         }} />;
       case 'puzzles':
         return (
@@ -629,38 +639,25 @@ export default function App() {
       </main>
 
       <footer className="bg-gray-900 text-white py-12 px-4 mt-20">
-        <div className="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
-          <div className="col-span-2">
-            <div className="flex items-center gap-2 mb-6">
-              <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white">
-                <Star size={24} fill="currentColor" />
-              </div>
-              <span className="text-2xl font-black">مغامرات المعرفة</span>
+        <div className="max-w-7xl mx-auto flex flex-col items-center text-center">
+          <div className="flex items-center gap-2 mb-6 justify-center">
+            <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white">
+              <Star size={24} fill="currentColor" />
             </div>
-            <p className="text-gray-400 text-lg leading-relaxed max-w-md">
-              منصة تعليمية آمنة وممتعة تهدف إلى تنمية مهارات الأطفال وإثارة فضولهم العلمي من خلال محتوى تفاعلي عالي الجودة.
-            </p>
+            <span className="text-2xl font-black">مغامرات المعرفة</span>
           </div>
-          <div>
-            <h4 className="text-xl font-bold mb-6">روابط سريعة</h4>
-            <ul className="space-y-4 text-gray-400">
-              <li><button onClick={() => setActiveTab('home')} className="hover:text-primary transition-colors">الرئيسية</button></li>
-              <li><button onClick={() => setActiveTab('categories')} className="hover:text-primary transition-colors">الأقسام</button></li>
-              <li><button onClick={() => setActiveTab('puzzles')} className="hover:text-primary transition-colors">الألغاز</button></li>
-              <li><button onClick={() => setActiveTab('games')} className="hover:text-primary transition-colors">الألعاب</button></li>
-              <li><button onClick={() => setActiveTab('parents')} className="hover:text-primary transition-colors">للأهل</button></li>
-            </ul>
+          <p className="text-gray-400 text-lg leading-relaxed max-w-2xl mb-8">
+            منصة تعليمية آمنة وممتعة تهدف إلى تنمية مهارات الأطفال وإثارة فضولهم العلمي من خلال محتوى تفاعلي عالي الجودة.
+          </p>
+          <div className="flex gap-8 mb-8">
+            <button onClick={() => setActiveTab('home')} className="text-gray-400 hover:text-primary transition-colors font-bold">الرئيسية</button>
+            <button onClick={() => setActiveTab('categories')} className="text-gray-400 hover:text-primary transition-colors font-bold">الأقسام</button>
+            <button onClick={() => setActiveTab('puzzles')} className="text-gray-400 hover:text-primary transition-colors font-bold">الألغاز</button>
+            <button onClick={() => setActiveTab('games')} className="text-gray-400 hover:text-primary transition-colors font-bold">الألعاب</button>
           </div>
-          <div>
-            <h4 className="text-xl font-bold mb-6">تواصل معنا</h4>
-            <p className="text-gray-400 mb-4">هل لديك اقتراح أو سؤال؟</p>
-            <button className="bg-white/10 hover:bg-white/20 px-6 py-3 rounded-xl font-bold transition-all w-full">
-              أرسل رسالة ✉️
-            </button>
+          <div className="w-full border-t border-white/10 pt-8 text-gray-500">
+            <p>© 2026 مغامرات المعرفة. جميع الحقوق محفوظة.</p>
           </div>
-        </div>
-        <div className="max-w-7xl mx-auto border-t border-white/10 mt-12 pt-8 text-center text-gray-500">
-          <p>© 2024 مغامرات المعرفة. جميع الحقوق محفوظة.</p>
         </div>
       </footer>
     </div>

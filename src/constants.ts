@@ -59,7 +59,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt: 'تعلم العد باللغة العربية مع الأناشيد الممتعة.',
     content: 'الأرقام هي أصدقاؤنا! سنتعلم اليوم كيف نعد من واحد إلى عشرة. كم تفاحة ترى في الشجرة؟ هيا نعدها معاً: واحد، اثنان، ثلاثة...',
     category: Category.MATH,
-    image: 'https://images.unsplash.com/photo-1594608661623-aa0bd3a67d28?w=800&q=80',
+    image: 'https://i.pinimg.com/736x/04/da/79/04da79601cfb2b87028df6a823a7e836.jpg',
     videoUrl: 'https://www.youtube.com/embed/eZmQ-SnSD8Y?si=EY0IekNfNKDf4wjz',
     date: '2024-03-24',
     readTime: 'فيديو'
@@ -119,6 +119,134 @@ export const PUZZLES: Puzzle[] = [
     correctAnswer: 'الظل',
     hint: 'أرافقك دائماً عندما تكون الشمس ساطعة.',
     type: 'multiple-choice'
+  },
+  {
+    id: 'p5',
+    question: 'ما هو الكوكب الذي نعيش عليه؟',
+    options: ['المريخ', 'الأرض', 'المشتري', 'الزهرة'],
+    correctAnswer: 'الأرض',
+    hint: 'يسمى الكوكب الأزرق.',
+    type: 'multiple-choice'
+  },
+  {
+    id: 'p6',
+    question: 'شيء نأكله في الصباح ونشربه في المساء، ما هو؟',
+    options: ['الخبز', 'الحليب', 'البيض', 'التفاح'],
+    correctAnswer: 'الحليب',
+    hint: 'مفيد جداً للعظام والأسنان.',
+    type: 'multiple-choice'
+  },
+  {
+    id: 'p7',
+    question: 'ما هو أسرع حيوان بري في العالم؟',
+    options: ['الأسد', 'النمر', 'الفهد', 'الحصان'],
+    correctAnswer: 'الفهد',
+    hint: 'لديه بقع سوداء على جسمه وسريع جداً.',
+    type: 'multiple-choice'
+  },
+  {
+    id: 'p8',
+    question: 'كم عدد أيام الأسبوع؟',
+    options: ['5', '6', '7', '8'],
+    correctAnswer: '7',
+    hint: 'يبدأ بيوم السبت وينتهي بالجمعة.',
+    type: 'multiple-choice'
+  },
+  {
+    id: 'p9',
+    question: 'ما هو الشيء الذي يكسو جسم السمكة؟',
+    options: ['الريش', 'الفرو', 'القشور', 'الجلد'],
+    correctAnswer: 'القشور',
+    hint: 'تساعدها على الحركة في الماء.',
+    type: 'multiple-choice'
+  },
+  {
+    id: 'p10',
+    question: 'أين يعيش الجمل؟',
+    options: ['الغابة', 'البحر', 'الصحراء', 'القطب الشمالي'],
+    correctAnswer: 'الصحراء',
+    hint: 'يتحمل العطش والجوع لفترات طويلة.',
+    type: 'multiple-choice'
+  },
+  {
+    id: 'p11',
+    question: 'ما هو لون الموز عندما ينضج؟',
+    options: ['أحمر', 'أزرق', 'أصفر', 'أخضر'],
+    correctAnswer: 'أصفر',
+    hint: 'لون مشرق مثل الشمس.',
+    type: 'multiple-choice'
+  },
+  {
+    id: 'p12',
+    question: 'ما هو الشيء الذي نراه في الليل ولا نراه في النهار؟',
+    options: ['الشمس', 'القمر', 'السحب', 'الأشجار'],
+    correctAnswer: 'القمر',
+    hint: 'يضيء لنا السماء المظلمة.',
+    type: 'multiple-choice'
+  },
+  {
+    id: 'p13',
+    question: 'كم عدد أضلاع المثلث؟',
+    options: ['2', '3', '4', '5'],
+    correctAnswer: '3',
+    hint: 'له ثلاث زوايا وثلاثة أضلاع.',
+    type: 'multiple-choice'
+  },
+  {
+    id: 'p14',
+    question: 'ما هو الطائر الذي لا يطير؟',
+    options: ['العصفور', 'النعامة', 'الصقر', 'الحمام'],
+    correctAnswer: 'النعامة',
+    hint: 'لها أرجل طويلة وسريعة جداً في الجري.',
+    type: 'multiple-choice'
+  },
+  {
+    id: 'p15',
+    question: 'ما هو العضو المسؤول عن حاسة الشم؟',
+    options: ['العين', 'الأذن', 'الأنف', 'اللسان'],
+    correctAnswer: 'الأنف',
+    hint: 'نستخدمه لشم الروائح الجميلة.',
+    type: 'multiple-choice'
+  },
+  {
+    id: 'p16',
+    question: 'ما هو الشيء الذي له أربع أرجل ولا يمشي؟',
+    options: ['الكلب', 'القطة', 'الكرسي', 'الفيل'],
+    correctAnswer: 'الكرسي',
+    hint: 'نجلس عليه لنرتاح.',
+    type: 'multiple-choice'
+  },
+  {
+    id: 'p17',
+    question: 'ما هو لون الغراب؟',
+    options: ['أبيض', 'أسود', 'رمادي', 'بني'],
+    correctAnswer: 'أسود',
+    hint: 'لون الليل المظلم.',
+    type: 'multiple-choice'
+  },
+  {
+    id: 'p18',
+    question: 'ما هو الفاكهة التي تسمى بملك الفواكه؟',
+    options: ['التفاح', 'العنب', 'المانجو', 'البطيخ'],
+    correctAnswer: 'المانجو',
+    hint: 'طعمها لذيذ ولونها أصفر أو برتقالي.',
+    type: 'multiple-choice'
+  },
+  {
+    id: 'p19',
+    question: 'ما هو الشيء الذي يطير بدون أجنحة ويبكي بدون عيون؟',
+    options: ['الطائرة', 'السحاب', 'العصفور', 'الفراشة'],
+    correctAnswer: 'السحاب',
+    hint: 'يمطر عندما يمتلئ بالماء.',
+    type: 'multiple-choice'
+  },
+  {
+    id: 'p20',
+    question: 'ما هو الحيوان الذي يصدر صوت "صهيل"؟',
+    options: ['الكلب', 'القطة', 'الحصان', 'البقرة'],
+    correctAnswer: 'الحصان',
+    hint: 'حيوان قوي وسريع نركب على ظهره.',
+    type: 'multiple-choice'
   }
 ];
 
@@ -126,44 +254,58 @@ export const GAMES: Game[] = [
   {
     id: 'g1',
     title: 'مطابقة الحروف العربية',
-    description: 'لعبة ممتعة لمطابقة الحروف العربية مع الكلمات والصور المناسبة.',
+    description: 'لعبة ممتعة لتمييز الحروف والاشكال والارقام',
     thumbnail: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=400&q=80',
-    url: 'https://wordwall.net/embed/0bdc8c04372541c1888f57965adfcc8a'
+    url: 'https://learningapps.org/watch?app=13486643'
   },
   {
     id: 'g2',
     title: 'تحدي الأرقام العربية',
     description: 'تعلم الأرقام العربية من 0 إلى 10 من خلال لعبة المطابقة التفاعلية.',
     thumbnail: 'https://images.unsplash.com/photo-1509228468518-180dd4864904?w=400&q=80',
-    url: 'https://wordwall.net/embed/resource/80112048'
+    url: 'https://wordwall.net/embed/0bdc8c04372541c1888f57965adfcc8a'
   },
   {
     id: 'g3',
     title: 'عالم الأشكال الهندسية',
     description: 'اكتشف الأشكال الهندسية المختلفة وميز بينها في هذه اللعبة التعليمية.',
     thumbnail: 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400&q=80',
-    url: 'https://wordwall.net/embed/resource/1d0228ffd6754c9abaf97419f3cd5a2d'
+    url: 'https://learningapps.org/watch?app=17498388'
   },
   {
     id: 'g4',
     title: 'حيوانات الغابة العربية',
-    description: 'تعرف على أسماء حيوانات الغابة باللغة العربية في جو من المرح.',
+    description: 'ترف على الحيوانات البالغة والصغيرة وتصنيفها من خلال الصور.',
     thumbnail: 'https://images.unsplash.com/photo-1534351590666-13e3e96b5017?w=400&q=80',
-    url: 'https://wordwall.net/embed/resource/329943705ce447f5bffcb2a20839afec'
+    url: 'https://learningapps.org/watch?app=39305005'
   },
   {
     id: 'g5',
     title: 'مسابقة الألوان الممتعة',
     description: 'اختبر معرفتك بالألوان من خلال مسابقة تفاعلية سريعة ومشوقة.',
     thumbnail: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=400&q=80',
-    url: 'https://wordwall.net/embed/resource/8f5a8bc50f5d483d9e5fbfd39fc088a0'
+    url: 'https://learningapps.org/watch?app=22000813'
   },
   {
     id: 'g6',
     title: 'رحلة الطعام الصحي',
     description: 'تعلم التمييز بين الطعام الصحي وغير الصحي في هذه اللعبة المفيدة.',
     thumbnail: 'https://images.unsplash.com/photo-1485546246426-74dc88dec4d9?w=400&q=80',
-    url: 'https://wordwall.net/embed/resource/0abad26b8c7247088b967831f4348ee0'
+    url: 'https://learningapps.org/watch?app=11832876'
+  },
+  {
+    id: 'g7',
+    title: 'نشاط إبداعي: مطابقة المهن',
+    description: 'تعرف على المهن المختلفة وأدواتها من خلال هذا النشاط الممتع.',
+    thumbnail: 'https://mrsasmaa.com/wp-content/uploads/2023/01/%D8%A8%D8%B7%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%87%D9%86-7-150x150.jpg',
+    url: 'https://learningapps.org/watch?app=3137015'
+  },
+  {
+    id: 'g8',
+    title: 'تحدي ترتيب الكلمات',
+    description: 'نشاط تفاعلي لترتيب الكلمات وتكوين جملة صحيحة باللغة العربية.',
+    thumbnail: 'https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=400&q=80',
+    url: 'https://learningapps.org/watch?app=18244917'
   }
 ];
 
